@@ -1,0 +1,17 @@
+{
+  "interval_seconds": 60,
+  "targets": [
+    {
+      "name": "辦公室網路",
+      "type": "ping",
+      "target": "8.8.8.8",
+      "timeout_seconds": 2
+    },
+    {
+      "name": "公司網站",
+      "type": "http",
+      "target": "https://www.google.com/",
+      "timeout_seconds": 5
+    }
+  ]
+}
